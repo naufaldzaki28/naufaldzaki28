@@ -1,6 +1,6 @@
 # Halo, Saya Naufal Dzaki 👋
 
-Mahasiswa Informatika semester 4 di **UIN Sunan Gunung Djati Bandung** yang berdomisili di Baleendah, Kabupaten Bandung. Saya adalah seorang **Full-stack Developer** yang berfokus pada pengembangan sistem informasi pelayanan publik dan solusi digital yang berdampak.
+Mahasiswa Informatika semester 5 di **UIN Sunan Gunung Djati Bandung** yang berdomisili di Baleendah, Kabupaten Bandung. Saya adalah seorang **Full-stack Developer** yang berfokus pada pengembangan sistem informasi pelayanan publik dan solusi digital yang berdampak.
 
 ---
 
@@ -8,13 +8,13 @@ Mahasiswa Informatika semester 4 di **UIN Sunan Gunung Djati Bandung** yang berd
 - [**e-Layak**](https://github.com/naufaldzaki28/E-Layak) — Platform layanan kampus digital buatan mandiri untuk efisiensi birokrasi mahasiswa.
 - **SIEMPUS (Sistem Informasi Pelayanan Puskesmas)** — Digitalisasi manajemen kesehatan masyarakat berbasis Laravel.
 - **Project-Digipus** — Sistem manajemen perpustakaan digital untuk akses literasi yang lebih mudah.
-- **Content Filter** — Sistem pendeteksi konten tidak pantas untuk menjaga keamanan ruang siber.
+- **Kruskalofix** — Sistem pendeteksi konten tidak pantas untuk menjaga keamanan ruang siber.
 
 ## 🤝 Proyek Kolaborasi Terbaru
-- [**MokaPro**](https://github.com/stepennnn/MokaPro) — *(Tambahkan deskripsi singkat & peranmu di sini)*
-- [**NugasYuk-Android**](https://github.com/Jhamax/NugasYuk-Android) — *(Tambahkan deskripsi singkat, misal: Aplikasi manajemen tugas berbasis Android)*
-- [**gudang-kopi**](https://github.com/manza203/gudang-kopi) — *(Tambahkan deskripsi singkat & peranmu di sini)*
-- [**Digital-Madinah**](https://github.com/Harisnoresst/Digital-Madinah) — *(Tambahkan deskripsi singkat & peranmu di sini)*
+- [**MokaPro**](https://github.com/stepennnn/MokaPro) — Aplikasi web *Point of Sale* (POS) untuk operasional kafe. *(Peran: Project Manager & Finishing)*
+- [**NugasYuk-Android**](https://github.com/Jhamax/NugasYuk-Android) — Aplikasi manajemen tugas berbasis Android.
+- [**gudang-kopi**](https://github.com/manza203/gudang-kopi) — Aplikasi manajemen inventaris dan gudang kafe. *(Peran: Front-end Developer)*
+- [**Digital-Madinah**](https://github.com/Harisnoresst/Digital-Madinah) — Aplikasi donasi dan sosial Islami. *(Peran: Back-end Developer)*
 
 ---
 
